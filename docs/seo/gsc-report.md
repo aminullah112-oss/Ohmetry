@@ -1,61 +1,61 @@
 # Search Console report
 
-Site: sc-domain:ohmetry.com. Period: 2026-10-30 to 2026-11-27. Generated 2026-11-29.
+Site: sc-domain:ohmetry.com. Period: 2026-10-31 to 2026-11-28. Generated 2026-11-30.
 
 ## Top pages
 
 | Page | Clicks | Impressions | CTR | Avg position |
 |---|---|---|---|---|
-| /breaker-amps-to-watts-chart/ | 1 | 19 | 5.3 % | 6.9 |
+| /breaker-amps-to-watts-chart/ | 1 | 18 | 5.6 % | 6.7 |
 | /insulation-resistance-test-megger/ | 1 | 25 | 4.0 % | 33.6 |
-| /kva-to-amps-calculator/ | 1 | 215 | 0.5 % | 55.0 |
-| /ohms-law-calculator/ | 1 | 104 | 1.0 % | 50.3 |
-| /relay-setting-checklist/ | 1 | 23 | 4.3 % | 12.9 |
-| /toolkit/ | 1 | 4 | 25.0 % | 26.5 |
+| /kva-to-amps-calculator/ | 1 | 198 | 0.5 % | 55.0 |
+| /ohms-law-calculator/ | 1 | 99 | 1.0 % | 49.9 |
+| /relay-setting-checklist/ | 1 | 20 | 5.0 % | 13.5 |
+| /toolkit/ | 1 | 3 | 33.3 % | 32.3 |
 | /wire-size-by-distance-chart/ | 1 | 20 | 5.0 % | 18.8 |
-| / | 0 | 96 | 0.0 % | 70.3 |
+| / | 0 | 100 | 0.0 % | 70.0 |
 | /about/ | 0 | 1 | 0.0 % | 3.0 |
-| /amps-to-watts-calculator/ | 0 | 88 | 0.0 % | 67.4 |
-| /awg-to-mm2-converter/ | 0 | 108 | 0.0 % | 72.6 |
-| /battery-bank-calculator/ | 0 | 46 | 0.0 % | 38.3 |
-| /breaker-size-calculator/ | 0 | 35 | 0.0 % | 44.7 |
+| /amps-to-watts-calculator/ | 0 | 80 | 0.0 % | 67.8 |
+| /awg-to-mm2-converter/ | 0 | 96 | 0.0 % | 75.0 |
+| /battery-bank-calculator/ | 0 | 45 | 0.0 % | 39.0 |
+| /breaker-size-calculator/ | 0 | 34 | 0.0 % | 43.7 |
 | /cable-derating-factor-chart/ | 0 | 89 | 0.0 % | 38.5 |
 | /cable-fault-current-calculator/ | 0 | 18 | 0.0 % | 28.9 |
-| /cable-size-calculator/ | 0 | 118 | 0.0 % | 83.0 |
-| /charts/ | 0 | 13 | 0.0 % | 19.8 |
-| /conduit-fill-calculator/ | 0 | 67 | 0.0 % | 62.4 |
+| /cable-size-calculator/ | 0 | 115 | 0.0 % | 82.4 |
+| /charts/ | 0 | 12 | 0.0 % | 21.0 |
+| /conduit-fill-calculator/ | 0 | 66 | 0.0 % | 63.3 |
 | /contact/ | 0 | 1 | 0.0 % | 4.0 |
 | /corrections/ | 0 | 1 | 0.0 % | 43.0 |
-| /ct-burden-calculator/ | 0 | 18 | 0.0 % | 22.6 |
-| /earth-conductor-size-calculator/ | 0 | 118 | 0.0 % | 76.1 |
-| /earth-resistance-calculator/ | 0 | 60 | 0.0 % | 39.9 |
-| /electrical/ | 0 | 12 | 0.0 % | 74.8 |
-| /ev-charger-wire-size-calculator/ | 0 | 4 | 0.0 % | 2.8 |
-| /generator-size-calculator/ | 0 | 122 | 0.0 % | 62.2 |
+| /ct-burden-calculator/ | 0 | 17 | 0.0 % | 23.9 |
+| /earth-conductor-size-calculator/ | 0 | 116 | 0.0 % | 75.8 |
+| /earth-resistance-calculator/ | 0 | 53 | 0.0 % | 38.7 |
+| /electrical/ | 0 | 11 | 0.0 % | 74.0 |
+| /ev-charger-wire-size-calculator/ | 0 | 3 | 0.0 % | 2.0 |
+| /generator-size-calculator/ | 0 | 105 | 0.0 % | 62.0 |
 | /how-to-size-a-cable/ | 0 | 64 | 0.0 % | 89.3 |
-| /how-to-size-a-circuit-breaker/ | 0 | 13 | 0.0 % | 49.5 |
-| /hp-to-amps-calculator/ | 0 | 62 | 0.0 % | 36.6 |
-| /idmt-relay-calculator/ | 0 | 67 | 0.0 % | 26.2 |
+| /how-to-size-a-circuit-breaker/ | 0 | 10 | 0.0 % | 54.7 |
+| /hp-to-amps-calculator/ | 0 | 55 | 0.0 % | 34.1 |
+| /idmt-relay-calculator/ | 0 | 62 | 0.0 % | 28.0 |
 | /inverter-size-calculator/ | 0 | 4 | 0.0 % | 25.8 |
-| /kw-to-amps-calculator/ | 0 | 192 | 0.0 % | 67.1 |
-| /kw-to-amps-chart/ | 0 | 114 | 0.0 % | 51.3 |
-| /motor-circuit-calculator/ | 0 | 28 | 0.0 % | 35.9 |
-| /nec-voltage-drop-guide/ | 0 | 21 | 0.0 % | 13.0 |
+| /kw-to-amps-calculator/ | 0 | 179 | 0.0 % | 68.2 |
+| /kw-to-amps-chart/ | 0 | 109 | 0.0 % | 51.3 |
+| /motor-circuit-calculator/ | 0 | 25 | 0.0 % | 33.7 |
+| /nec-voltage-drop-guide/ | 0 | 20 | 0.0 % | 13.6 |
 | /neutral-conductor-sizing-calculator/ | 0 | 23 | 0.0 % | 15.5 |
-| /off-grid-solar-calculator/ | 0 | 39 | 0.0 % | 78.7 |
-| /power-factor-correction-calculator/ | 0 | 43 | 0.0 % | 63.4 |
-| /power-factor-correction-chart/ | 0 | 37 | 0.0 % | 38.8 |
+| /off-grid-solar-calculator/ | 0 | 36 | 0.0 % | 78.5 |
+| /power-factor-correction-calculator/ | 0 | 42 | 0.0 % | 64.7 |
+| /power-factor-correction-chart/ | 0 | 32 | 0.0 % | 37.8 |
 | /protection/ | 0 | 7 | 0.0 % | 74.6 |
-| /short-circuit-current-calculator/ | 0 | 49 | 0.0 % | 64.6 |
+| /short-circuit-current-calculator/ | 0 | 43 | 0.0 % | 64.8 |
 | /solar-ev/ | 0 | 1 | 0.0 % | 73.0 |
-| /solar-panel-calculator/ | 0 | 279 | 0.0 % | 75.8 |
-| /solar-wire-size-calculator/ | 0 | 140 | 0.0 % | 72.5 |
-| /three-phase-power-calculator/ | 0 | 97 | 0.0 % | 73.2 |
-| /transformer-full-load-current-calculator/ | 0 | 172 | 0.0 % | 17.0 |
+| /solar-panel-calculator/ | 0 | 264 | 0.0 % | 76.3 |
+| /solar-wire-size-calculator/ | 0 | 130 | 0.0 % | 72.4 |
+| /three-phase-power-calculator/ | 0 | 73 | 0.0 % | 74.7 |
+| /transformer-full-load-current-calculator/ | 0 | 157 | 0.0 % | 17.5 |
 | /transformer-full-load-current-chart/ | 0 | 5 | 0.0 % | 3.2 |
-| /transformer-short-circuit-current-chart/ | 0 | 12 | 0.0 % | 15.3 |
-| /voltage-drop-calculator/ | 0 | 866 | 0.0 % | 70.7 |
-| /voltage-drop-chart/ | 0 | 53 | 0.0 % | 23.1 |
+| /transformer-short-circuit-current-chart/ | 0 | 7 | 0.0 % | 21.0 |
+| /voltage-drop-calculator/ | 0 | 826 | 0.0 % | 70.9 |
+| /voltage-drop-chart/ | 0 | 49 | 0.0 % | 24.6 |
 
 ## Top queries
 
@@ -110,7 +110,7 @@ Site: sc-domain:ohmetry.com. Period: 2026-10-30 to 2026-11-27. Generated 2026-11
 | 18kw amps | 0 | 3 | 0.0 % | 58.7 |
 | 1kw single phase amps | 0 | 1 | 0.0 % | 70.0 |
 | 1kw to amp 220v | 0 | 1 | 0.0 % | 74.0 |
-| 2 0 awg to mm2 | 0 | 2 | 0.0 % | 97.5 |
+| 2 0 awg to mm2 | 0 | 1 | 0.0 % | 96.0 |
 
 ## How to read this
 
