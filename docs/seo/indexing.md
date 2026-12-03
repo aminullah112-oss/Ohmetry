@@ -1,6 +1,6 @@
 # Indexing status (URL Inspection API)
 
-Site: sc-domain:ohmetry.com. Checked 2026-11-25. 71 sitemap URLs: 2 indexed, 69 not indexed, 0 could not be checked.
+Site: sc-domain:ohmetry.com. Checked 2026-12-03. 64 sitemap URLs: 2 indexed, 62 not indexed, 0 could not be checked.
 
 ## Not indexed
 
@@ -40,13 +40,6 @@ Site: sc-domain:ohmetry.com. Checked 2026-11-25. 71 sitemap URLs: 2 indexed, 69 
 | /kw-to-amps-calculator/ | Crawled - currently not indexed | 2026-11-18 | SUCCESSFUL |
 | /kw-to-amps-chart/ | Crawled - currently not indexed | 2026-11-24 | SUCCESSFUL |
 | /kw-to-hp-calculator/ | Crawled - currently not indexed | 2026-11-05 | SUCCESSFUL |
-| /makerlab/ | URL is unknown to Google | never | PAGE_FETCH_STATE_UNSPECIFIED |
-| /makerlab/projects/ | URL is unknown to Google | never | PAGE_FETCH_STATE_UNSPECIFIED |
-| /makerlab/projects/arduino-pid-line-following-robot/ | URL is unknown to Google | never | PAGE_FETCH_STATE_UNSPECIFIED |
-| /makerlab/projects/esp32-smart-energy-meter/ | URL is unknown to Google | never | PAGE_FETCH_STATE_UNSPECIFIED |
-| /makerlab/projects/iot-smart-irrigation-system/ | URL is unknown to Google | never | PAGE_FETCH_STATE_UNSPECIFIED |
-| /makerlab/projects/raspberry-pi-ai-object-detection/ | URL is unknown to Google | never | PAGE_FETCH_STATE_UNSPECIFIED |
-| /makerlab/projects/rfid-attendance-system/ | URL is unknown to Google | never | PAGE_FETCH_STATE_UNSPECIFIED |
 | /methodology/ | Crawled - currently not indexed | 2026-11-09 | SUCCESSFUL |
 | /motor-circuit-calculator/ | Crawled - currently not indexed | 2026-11-18 | SUCCESSFUL |
 | /nec-voltage-drop-guide/ | Crawled - currently not indexed | 2026-11-10 | SUCCESSFUL |
@@ -59,7 +52,7 @@ Site: sc-domain:ohmetry.com. Checked 2026-11-25. 71 sitemap URLs: 2 indexed, 69 
 | /protection/ | Crawled - currently not indexed | 2026-11-01 | SUCCESSFUL |
 | /relay-setting-checklist/ | Crawled - currently not indexed | 2026-11-09 | SUCCESSFUL |
 | /short-circuit-current-calculator/ | Crawled - currently not indexed | 2026-11-24 | SUCCESSFUL |
-| /solar-ev/ | Crawled - currently not indexed | 2026-11-25 | SUCCESSFUL |
+| /solar-ev/ | Crawled - currently not indexed | 2026-12-01 | SUCCESSFUL |
 | /solar-panel-calculator/ | Crawled - currently not indexed | 2026-11-24 | SUCCESSFUL |
 | /solar-wire-size-calculator/ | Crawled - currently not indexed | 2026-11-24 | SUCCESSFUL |
 | /three-phase-power-calculator/ | Crawled - currently not indexed | 2026-11-18 | SUCCESSFUL |

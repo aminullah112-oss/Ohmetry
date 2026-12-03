@@ -1,7 +1,7 @@
 {
- "checked": "2026-11-25",
+ "checked": "2026-12-03",
  "site": "sc-domain:ohmetry.com",
- "total": 71,
+ "total": 64,
  "indexed": 2,
  "results": [
   {
@@ -390,62 +390,6 @@
    "userCanonical": "https://ohmetry.com/kw-to-hp-calculator/"
   },
   {
-   "url": "https://ohmetry.com/makerlab/",
-   "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
-   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexing": "INDEXING_STATE_UNSPECIFIED"
-  },
-  {
-   "url": "https://ohmetry.com/makerlab/projects/",
-   "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
-   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexing": "INDEXING_STATE_UNSPECIFIED"
-  },
-  {
-   "url": "https://ohmetry.com/makerlab/projects/arduino-pid-line-following-robot/",
-   "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
-   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexing": "INDEXING_STATE_UNSPECIFIED"
-  },
-  {
-   "url": "https://ohmetry.com/makerlab/projects/esp32-smart-energy-meter/",
-   "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
-   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexing": "INDEXING_STATE_UNSPECIFIED"
-  },
-  {
-   "url": "https://ohmetry.com/makerlab/projects/iot-smart-irrigation-system/",
-   "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
-   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexing": "INDEXING_STATE_UNSPECIFIED"
-  },
-  {
-   "url": "https://ohmetry.com/makerlab/projects/raspberry-pi-ai-object-detection/",
-   "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
-   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexing": "INDEXING_STATE_UNSPECIFIED"
-  },
-  {
-   "url": "https://ohmetry.com/makerlab/projects/rfid-attendance-system/",
-   "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
-   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexing": "INDEXING_STATE_UNSPECIFIED"
-  },
-  {
    "url": "https://ohmetry.com/methodology/",
    "verdict": "NEUTRAL",
    "coverage": "Crawled - currently not indexed",
@@ -581,7 +525,7 @@
    "url": "https://ohmetry.com/solar-ev/",
    "verdict": "NEUTRAL",
    "coverage": "Crawled - currently not indexed",
-   "crawled": "2026-11-25",
+   "crawled": "2026-12-01",
    "fetch": "SUCCESSFUL",
    "robots": "ALLOWED",
    "indexing": "INDEXING_ALLOWED",
