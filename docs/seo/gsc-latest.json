@@ -1,18 +1,12 @@
 {
- "generated": "2026-12-03",
- "start": "2026-11-03",
- "end": "2026-12-01",
+ "generated": "2026-12-04",
+ "start": "2026-11-04",
+ "end": "2026-12-02",
  "totals": {
-  "clicks": 3,
-  "impressions": 2859
+  "clicks": 4,
+  "impressions": 2334
  },
  "daily": [
-  {
-   "date": "2026-11-03",
-   "clicks": 0,
-   "impressions": 532,
-   "position": 61.4
-  },
   {
    "date": "2026-11-04",
    "clicks": 0,
@@ -180,120 +174,112 @@
    "clicks": 0,
    "impressions": 11,
    "position": 65.8
+  },
+  {
+   "date": "2026-12-02",
+   "clicks": 1,
+   "impressions": 7,
+   "position": 78
   }
  ],
  "pages": [
   {
+   "page": "/",
+   "clicks": 1,
+   "impressions": 114,
+   "ctr": 0.0088,
+   "position": 67.3
+  },
+  {
    "page": "/insulation-resistance-test-megger/",
    "clicks": 1,
-   "impressions": 25,
-   "ctr": 0.04,
-   "position": 33.6
+   "impressions": 23,
+   "ctr": 0.0435,
+   "position": 35.7
   },
   {
    "page": "/ohms-law-calculator/",
    "clicks": 1,
-   "impressions": 66,
-   "ctr": 0.0152,
-   "position": 53.9
+   "impressions": 57,
+   "ctr": 0.0175,
+   "position": 51.9
   },
   {
    "page": "/relay-setting-checklist/",
    "clicks": 1,
-   "impressions": 13,
-   "ctr": 0.0769,
-   "position": 8.5
-  },
-  {
-   "page": "/",
-   "clicks": 0,
-   "impressions": 119,
-   "ctr": 0,
-   "position": 67.9
-  },
-  {
-   "page": "/about/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
+   "impressions": 11,
+   "ctr": 0.0909,
+   "position": 5
   },
   {
    "page": "/amps-to-watts-calculator/",
    "clicks": 0,
-   "impressions": 57,
+   "impressions": 51,
    "ctr": 0,
-   "position": 67.6
+   "position": 66.6
   },
   {
    "page": "/awg-to-mm2-converter/",
    "clicks": 0,
-   "impressions": 68,
+   "impressions": 61,
    "ctr": 0,
-   "position": 77
+   "position": 76.7
   },
   {
    "page": "/battery-bank-calculator/",
    "clicks": 0,
-   "impressions": 34,
+   "impressions": 27,
    "ctr": 0,
-   "position": 37.1
+   "position": 34.5
   },
   {
    "page": "/breaker-amps-to-watts-chart/",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 3,
    "ctr": 0,
-   "position": 5
+   "position": 5.7
   },
   {
    "page": "/breaker-size-calculator/",
    "clicks": 0,
-   "impressions": 27,
+   "impressions": 25,
    "ctr": 0,
-   "position": 48.5
+   "position": 51.6
   },
   {
    "page": "/cable-derating-factor-chart/",
    "clicks": 0,
-   "impressions": 47,
+   "impressions": 1,
    "ctr": 0,
-   "position": 35.9
+   "position": 36
   },
   {
    "page": "/cable-fault-current-calculator/",
    "clicks": 0,
-   "impressions": 14,
+   "impressions": 13,
    "ctr": 0,
-   "position": 32.2
+   "position": 27.8
   },
   {
    "page": "/cable-size-calculator/",
    "clicks": 0,
-   "impressions": 94,
+   "impressions": 80,
    "ctr": 0,
-   "position": 80.6
+   "position": 78.8
   },
   {
    "page": "/charts/",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 6,
    "ctr": 0,
-   "position": 20.4
+   "position": 18.2
   },
   {
    "page": "/conduit-fill-calculator/",
    "clicks": 0,
-   "impressions": 52,
+   "impressions": 48,
    "ctr": 0,
-   "position": 58.8
-  },
-  {
-   "page": "/contact/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
+   "position": 55.7
   },
   {
    "page": "/corrections/",
@@ -305,30 +291,30 @@
   {
    "page": "/ct-burden-calculator/",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 6,
    "ctr": 0,
-   "position": 27.9
+   "position": 19.2
   },
   {
    "page": "/earth-conductor-size-calculator/",
    "clicks": 0,
-   "impressions": 84,
+   "impressions": 67,
    "ctr": 0,
-   "position": 76.1
+   "position": 77
   },
   {
    "page": "/earth-resistance-calculator/",
    "clicks": 0,
-   "impressions": 36,
+   "impressions": 29,
    "ctr": 0,
-   "position": 37.5
+   "position": 39.4
   },
   {
    "page": "/electrical/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 64
+   "position": 85
   },
   {
    "page": "/ev-charger-wire-size-calculator/",
@@ -340,37 +326,37 @@
   {
    "page": "/generator-size-calculator/",
    "clicks": 0,
-   "impressions": 60,
+   "impressions": 53,
    "ctr": 0,
-   "position": 59.2
+   "position": 57.2
   },
   {
    "page": "/how-to-size-a-cable/",
    "clicks": 0,
-   "impressions": 48,
+   "impressions": 38,
    "ctr": 0,
-   "position": 90.4
+   "position": 89.9
   },
   {
    "page": "/how-to-size-a-circuit-breaker/",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
-   "position": 69.6
+   "position": 84.5
   },
   {
    "page": "/hp-to-amps-calculator/",
    "clicks": 0,
-   "impressions": 35,
+   "impressions": 29,
    "ctr": 0,
-   "position": 28.9
+   "position": 29.8
   },
   {
    "page": "/idmt-relay-calculator/",
    "clicks": 0,
-   "impressions": 28,
+   "impressions": 23,
    "ctr": 0,
-   "position": 26.9
+   "position": 21.8
   },
   {
    "page": "/inverter-size-calculator/",
@@ -382,107 +368,107 @@
   {
    "page": "/kva-to-amps-calculator/",
    "clicks": 0,
-   "impressions": 120,
+   "impressions": 100,
    "ctr": 0,
-   "position": 53.9
+   "position": 57
   },
   {
    "page": "/kw-to-amps-calculator/",
    "clicks": 0,
-   "impressions": 128,
+   "impressions": 107,
    "ctr": 0,
-   "position": 68.5
+   "position": 69.2
   },
   {
    "page": "/kw-to-amps-chart/",
    "clicks": 0,
-   "impressions": 49,
+   "impressions": 32,
    "ctr": 0,
-   "position": 54.2
+   "position": 58.2
   },
   {
    "page": "/motor-circuit-calculator/",
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 13,
    "ctr": 0,
-   "position": 33.6
+   "position": 38.8
   },
   {
    "page": "/nec-voltage-drop-guide/",
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 14,
    "ctr": 0,
-   "position": 9
+   "position": 8.9
   },
   {
    "page": "/neutral-conductor-sizing-calculator/",
    "clicks": 0,
-   "impressions": 23,
+   "impressions": 22,
    "ctr": 0,
-   "position": 15.5
+   "position": 16.1
   },
   {
    "page": "/off-grid-solar-calculator/",
    "clicks": 0,
-   "impressions": 17,
+   "impressions": 11,
    "ctr": 0,
-   "position": 74.6
+   "position": 76.5
   },
   {
    "page": "/power-factor-correction-calculator/",
    "clicks": 0,
-   "impressions": 27,
+   "impressions": 24,
    "ctr": 0,
-   "position": 68.4
+   "position": 66
   },
   {
    "page": "/power-factor-correction-chart/",
    "clicks": 0,
-   "impressions": 21,
+   "impressions": 20,
    "ctr": 0,
-   "position": 35
+   "position": 36.4
   },
   {
    "page": "/protection/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 2,
    "ctr": 0,
-   "position": 64.5
+   "position": 65.5
   },
   {
    "page": "/short-circuit-current-calculator/",
    "clicks": 0,
-   "impressions": 28,
+   "impressions": 23,
    "ctr": 0,
-   "position": 62.3
+   "position": 64.9
   },
   {
    "page": "/solar-panel-calculator/",
    "clicks": 0,
-   "impressions": 170,
+   "impressions": 131,
    "ctr": 0,
-   "position": 77.5
+   "position": 77
   },
   {
    "page": "/solar-wire-size-calculator/",
    "clicks": 0,
-   "impressions": 94,
+   "impressions": 68,
    "ctr": 0,
-   "position": 74
+   "position": 71.9
   },
   {
    "page": "/three-phase-power-calculator/",
    "clicks": 0,
-   "impressions": 47,
+   "impressions": 42,
    "ctr": 0,
-   "position": 72.5
+   "position": 72.8
   },
   {
    "page": "/transformer-full-load-current-calculator/",
    "clicks": 0,
-   "impressions": 115,
+   "impressions": 92,
    "ctr": 0,
-   "position": 14.8
+   "position": 15
   },
   {
    "page": "/transformer-full-load-current-chart/",
@@ -501,37 +487,44 @@
   {
    "page": "/voltage-drop-calculator/",
    "clicks": 0,
-   "impressions": 584,
+   "impressions": 497,
    "ctr": 0,
-   "position": 70.4
+   "position": 69.7
   },
   {
    "page": "/voltage-drop-chart/",
    "clicks": 0,
-   "impressions": 33,
+   "impressions": 26,
    "ctr": 0,
-   "position": 30.8
+   "position": 37.8
   },
   {
    "page": "/voltage-drop-formula/",
    "clicks": 0,
-   "impressions": 41,
+   "impressions": 35,
    "ctr": 0,
-   "position": 90
+   "position": 89
   },
   {
    "page": "/watts-to-amps-calculator/",
    "clicks": 0,
-   "impressions": 80,
+   "impressions": 76,
    "ctr": 0,
-   "position": 68.3
+   "position": 67.7
   },
   {
    "page": "/what-happens-when-lightning-strikes-a-building/",
    "clicks": 0,
-   "impressions": 71,
+   "impressions": 59,
    "ctr": 0,
-   "position": 7.7
+   "position": 7.5
+  },
+  {
+   "page": "/wire-size-calculator/",
+   "clicks": 0,
+   "impressions": 254,
+   "ctr": 0,
+   "position": 76.1
   }
  ],
  "queries": [
@@ -543,25 +536,11 @@
    "position": 95
   },
   {
-   "query": "1 faset",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "query": "1 kilowatt ampere",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 100
-  },
-  {
-   "query": "1 kva to amps converter",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 61
   },
   {
    "query": "1 kvar to amps 3 phase",
@@ -576,27 +555,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 73
-  },
-  {
-   "query": "1 mva transformer full load current",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 72
-  },
-  {
-   "query": "10 amps to watts",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 60
-  },
-  {
-   "query": "10 awg in mm2",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 74
   },
   {
    "query": "100 kva to amps",
@@ -620,25 +578,11 @@
    "position": 91
   },
   {
-   "query": "11 kilowatts to amps",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 60.3
-  },
-  {
    "query": "11000/400",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 8.3
-  },
-  {
-   "query": "11kv current calculation",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 11
+   "position": 6.5
   },
   {
    "query": "12 awg to mm2",
@@ -706,16 +650,9 @@
   {
    "query": "16awg in mm2",
    "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 79.5
-  },
-  {
-   "query": "17 awg to mm2",
-   "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 80
+   "position": 81
   },
   {
    "query": "18 awg naar mm2",
@@ -737,13 +674,6 @@
    "impressions": 2,
    "ctr": 0,
    "position": 64.5
-  },
-  {
-   "query": "18 kva en ampere",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 86
   },
   {
    "query": "1800 watts to amps",
@@ -779,13 +709,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 96
-  },
-  {
-   "query": "2 5mm2 to awg",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 75.5
   },
   {
    "query": "2 awg en mm2",
@@ -825,9 +748,9 @@
   {
    "query": "20 awg to sqmm",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 95.5
+   "position": 95.3
   },
   {
    "query": "200 kva transformer full load current",
@@ -884,6 +807,76 @@
    "impressions": 1,
    "ctr": 0,
    "position": 85
+  },
+  {
+   "query": "240v voltage drop calculator",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46
+  },
+  {
+   "query": "24v cable calculator",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46
+  },
+  {
+   "query": "25 amps to watts",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 69
+  },
+  {
+   "query": "2kw in amps",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 76
+  },
+  {
+   "query": "3 4 emt conduit fill chart",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "query": "3 phase breaker size calculator",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 98.5
+  },
+  {
+   "query": "3 phase cable size calculator",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 98
+  },
+  {
+   "query": "3 phase capacitor kvar calculation",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 73.7
+  },
+  {
+   "query": "3 phase heater amps calculator",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 83
+  },
+  {
+   "query": "3 phase load calculation",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 95.7
   }
  ]
 }
