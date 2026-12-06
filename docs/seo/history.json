@@ -746,5 +746,18 @@
   "auditWarnings": 4,
   "gscClicks28": 4,
   "gscImpressions28": 1734
+ },
+ {
+  "date": "2026-12-06",
+  "pages": 65,
+  "indexable": 64,
+  "calculators": 32,
+  "guides": 20,
+  "tests": 279,
+  "commits": 295,
+  "auditFailures": 0,
+  "auditWarnings": 4,
+  "gscClicks28": 2,
+  "gscImpressions28": 1155
  }
 ]
