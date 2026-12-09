@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-03",
+ "checked": "2026-12-09",
  "site": "sc-domain:ohmetry.com",
- "total": 64,
+ "total": 65,
  "indexed": 2,
  "results": [
   {
@@ -179,6 +179,14 @@
    "indexing": "INDEXING_ALLOWED",
    "googleCanonical": "https://ohmetry.com/ct-burden-calculator/",
    "userCanonical": "https://ohmetry.com/ct-burden-calculator/"
+  },
+  {
+   "url": "https://ohmetry.com/data-centre-design-kit/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexing": "INDEXING_STATE_UNSPECIFIED"
   },
   {
    "url": "https://ohmetry.com/data-centre-load-calculation-example/",

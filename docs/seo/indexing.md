@@ -1,6 +1,6 @@
 # Indexing status (URL Inspection API)
 
-Site: sc-domain:ohmetry.com. Checked 2026-12-03. 64 sitemap URLs: 2 indexed, 62 not indexed, 0 could not be checked.
+Site: sc-domain:ohmetry.com. Checked 2026-12-09. 65 sitemap URLs: 2 indexed, 63 not indexed, 0 could not be checked.
 
 ## Not indexed
 
@@ -21,6 +21,7 @@ Site: sc-domain:ohmetry.com. Checked 2026-12-03. 64 sitemap URLs: 2 indexed, 62 
 | /contact/ | Crawled - currently not indexed | 2026-10-29 | SUCCESSFUL |
 | /corrections/ | Crawled - currently not indexed | 2026-11-09 | SUCCESSFUL |
 | /ct-burden-calculator/ | Crawled - currently not indexed | 2026-11-09 | SUCCESSFUL |
+| /data-centre-design-kit/ | URL is unknown to Google | never | PAGE_FETCH_STATE_UNSPECIFIED |
 | /data-centre-load-calculation-example/ | Crawled - currently not indexed | 2026-11-13 | SUCCESSFUL |
 | /disclaimer/ | Crawled - currently not indexed | 2026-11-09 | SUCCESSFUL |
 | /earth-conductor-size-calculator/ | Crawled - currently not indexed | 2026-11-09 | SUCCESSFUL |
