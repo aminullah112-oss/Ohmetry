@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PageHeader from '../../components/PageHeader.astro';
-import { site, toolkitReady } from '../../data/site';
+import { site, toolkitReady, dataCentreKit } from '../../data/site';
 import EmailCapture from '../../components/EmailCapture.astro';
 const crumbs = [{ name: 'Toolkit', href: '/toolkit/' }];
 ---
@@ -13,6 +13,12 @@ const crumbs = [{ name: 'Toolkit', href: '/toolkit/' }];
 >
   <PageHeader title={site.toolkitName} lead="The calculators here give you one answer at a time. The toolkit checks a whole project: circuit and load schedules, relay grading with a coordination plot, fault levels and more, in a workbook you keep." eyebrow="Workbook" crumbs={crumbs} />
   <article class="article prose">
+    <a class="card calc-card kit-card" href="/data-centre-design-kit/">
+      <span class="tag">ALSO AVAILABLE · PROJECT KIT · {dataCentreKit.price}</span>
+      <h3>{dataCentreKit.name}</h3>
+      <p>Looking for a whole worked project? One 300-rack data centre taken from 33 kV supply design to commissioning and handover, in six Excel workbooks with schedules, project control registers and exercises.</p>
+    </a>
+
     <h2>What is inside</h2>
     <p>One workbook, fifteen sheets, no macros. Every result is a formula you can read.</p>
     <ul>
@@ -34,9 +40,6 @@ const crumbs = [{ name: 'Toolkit', href: '/toolkit/' }];
 
     <h2>Free calculators and the workbook</h2>
     <p>The calculators on this site stay free. Use them for a quick answer. The workbook is for checking a whole project at once, working offline and adapting the method. It was built and checked in LibreOffice, its formula types were checked in Google Sheets, and it is designed to open in Excel. Start with the guides on <a href="/voltage-drop-formula/">voltage drop</a> and the <a href="/relay-setting-checklist/">relay setting checklist</a> to see how the calculations are explained.</p>
-
-    <h2>Looking for a whole worked project?</h2>
-    <p>The <a href="/data-centre-design-kit/">AI Data Centre Electrical Design Project Kit</a> takes one 300-rack data centre from supply design to commissioning and handover, with schedules, project control registers and exercises.</p>
 
     {toolkitReady ? (
       <>
