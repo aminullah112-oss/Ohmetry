@@ -26,6 +26,13 @@ export const site = {
 /** Shown on the home page. Update when the test count changes (`npm test`). */
 export const testCount = 279;
 
+/** Second Gumroad product: a worked data centre design project. Change the price here and on Gumroad together. */
+export const dataCentreKit = {
+  name: 'AI Data Centre Electrical Design Project Kit',
+  price: '$97',
+  gumroadUrl: 'https://ohmetry.gumroad.com/l/cnkbrck',
+};
+
 export const toolkitReady = Boolean(site.gumroadUrl);
 
 export const emailReady = Boolean(site.emailFormAction);

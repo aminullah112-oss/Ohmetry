@@ -1,0 +1,51 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import { dataCentreKit as kit } from '../../data/site';
+const crumbs = [{ name: 'Data centre design kit', href: '/data-centre-design-kit/' }];
+---
+<Base
+  title={`${kit.name} | Ohmetry`}
+  description="A 300-rack AI data centre worked from 33 kV supply to handover: calculations, cable and protection schedules, commissioning packs and 45 exercises, in Excel."
+  breadcrumbs={crumbs}
+>
+  <PageHeader title={kit.name} lead="One illustrative 300-rack AI data centre, worked from the 33 kV utility supply down to the rack PDUs and on through commissioning and handover. Six Excel workbooks that follow the documentation structure of a real critical-infrastructure project." eyebrow="Project kit" crumbs={crumbs} />
+  <article class="article prose">
+    <h2>The project</h2>
+    <p>Every workbook works on the same fictional facility, project MDC-AI-001, so the calculations, schedules and registers agree with one another.</p>
+    <ul>
+      <li>300 racks at 15 kW each: 4,500 kW of IT load.</li>
+      <li>2N architecture: Bus A and Bus B, each independently rated for the full load.</li>
+      <li>33 kV utility supply through a ring main unit, with step-down transformers, UPS with battery autonomy and standby diesel generators.</li>
+      <li>Designed to Uptime Institute Tier III, with a target PUE of 1.21.</li>
+    </ul>
+
+    <h2>What is inside</h2>
+    <p>A ZIP archive with six Excel workbooks and a README. No macros, no add-ins, and every sheet is editable.</p>
+    <ul>
+      <li><strong>Calculation Workbook.</strong> 13 calculation sheets: transformer sizing, cable sizing and derating to BS 7671, fault current to IEC 60909, voltage drop, UPS battery capacity, earth electrode design, and the load schedule with PUE. Includes a single line diagram from the 33 kV RMU to the rack PDUs.</li>
+      <li><strong>Engineering Schedule Pack.</strong> Drawing register (28 drawings), cable schedule (35 cables), equipment schedule (32 items), protection relay settings (16 devices and relays) and the load schedule.</li>
+      <li><strong>Approvals and Project Control Pack.</strong> A four-stage design gateway, procurement log (24 items with PO numbers and lead times), submittal register (22 items), RFI log (12 RFIs), change log (8 change orders) and risk register (15 risks).</li>
+      <li><strong>Commissioning and Handover Pack.</strong> An inspection and test plan with 39 activities and hold and witness points, 30 pre-energisation checks, a 39-step commissioning sequence, test result templates, a defect list and a 29-item handover checklist.</li>
+      <li><strong>Exercise and Answer Key.</strong> 45 exam-style questions at three levels: Foundation (20 questions, 40 marks), Application (15 questions, 60 marks) and Synthesis (10 questions, 50 marks), with full worked answers, a mark scheme and reference data.</li>
+      <li><strong>An additional project workbook,</strong> included in the same archive.</li>
+    </ul>
+
+    <h2>Standards referenced</h2>
+    <p>BS 7671:2018, IEC 60909, BS 7430, BS 7870, BS 5467, BS 5514, IEC 62040-3, IEC 62271-200, IEC 60255, TIA-942 and Uptime Institute Tier III.</p>
+
+    <h2>Who it is for</h2>
+    <p>Graduate and early-career electrical engineers who want to see how a data centre design hangs together from calculation to handover, engineers moving into data centres from other sectors, and anyone preparing for interviews or assessments on critical power. It is written by an electrical engineer with MV/HV and protection experience. The single calculations behind it are explained for free on this site, starting with the <a href="/data-centre-load-calculation-example/">data centre load calculation example</a>, the <a href="/cable-size-calculator/">cable size calculator</a> and the <a href="/short-circuit-current-calculator/">short-circuit current calculator</a>.</p>
+
+    <h2>What it is not</h2>
+    <p>This is a training document. All values are illustrative and for education. It is not a certified design: do not use it on a live project without independent engineering review against the standards and the client's design criteria you work to.</p>
+
+    <h2>Software</h2>
+    <p>Microsoft Excel 2016 or later, or LibreOffice Calc 7.0 or later (free).</p>
+
+    <h2>Get the kit</h2>
+    <p><a class="btn" href={kit.gumroadUrl}>Get the project kit for {kit.price}</a></p>
+    <p class="meta">One-time payment through Gumroad. You download the ZIP archive straight away. See the <a href="/privacy/">privacy policy</a> for what is collected.</p>
+    <p class="meta">Want one workbook for everyday checks instead? See the <a href="/toolkit/">Electrical Engineer's Toolkit</a>.</p>
+  </article>
+</Base>
