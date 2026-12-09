@@ -1,12 +1,12 @@
 {
-  "pages": 65,
-  "indexable": 64,
+  "pages": 66,
+  "indexable": 65,
   "noindex": 1,
   "failures": [],
   "warnings": [
-    "/contact/: only 191 words",
-    "/corrections/: only 206 words",
-    "/disclaimer/: only 187 words",
-    "/methodology/: only 265 words"
+    "/contact/: only 195 words",
+    "/corrections/: only 210 words",
+    "/disclaimer/: only 191 words",
+    "/methodology/: only 269 words"
   ]
 }
