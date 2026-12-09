@@ -3,8 +3,8 @@
  "start": "2026-11-09",
  "end": "2026-12-07",
  "totals": {
-  "clicks": 1,
-  "impressions": 129
+  "clicks": 2,
+  "impressions": 136
  },
  "daily": [
   {
@@ -174,15 +174,21 @@
    "clicks": 0,
    "impressions": 6,
    "position": 79.8
+  },
+  {
+   "date": "2026-12-07",
+   "clicks": 1,
+   "impressions": 7,
+   "position": 37.1
   }
  ],
  "pages": [
   {
    "page": "/",
-   "clicks": 1,
-   "impressions": 123,
-   "ctr": 0.0081,
-   "position": 66.4
+   "clicks": 2,
+   "impressions": 130,
+   "ctr": 0.0154,
+   "position": 64.8
   },
   {
    "page": "/conduit-fill-calculator/",
@@ -222,9 +228,9 @@
   {
    "page": "/transformer-full-load-current-chart/",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 6,
    "ctr": 0,
-   "position": 3.2
+   "position": 3
   },
   {
    "page": "/transformer-short-circuit-current-chart/",
@@ -266,9 +272,9 @@
   {
    "query": "earth fault loop impedance calculator",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 75
+   "position": 75.4
   },
   {
    "query": "earth loop impedance calculator",
@@ -287,16 +293,16 @@
   {
    "query": "fault loop calculator",
    "clicks": 0,
-   "impressions": 32,
+   "impressions": 33,
    "ctr": 0,
    "position": 88.7
   },
   {
    "query": "fault loop impedance calculator",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 11,
    "ctr": 0,
-   "position": 81
+   "position": 74.2
   },
   {
    "query": "kva to amps",

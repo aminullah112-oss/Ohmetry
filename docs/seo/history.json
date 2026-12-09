@@ -793,10 +793,10 @@
   "calculators": 32,
   "guides": 20,
   "tests": 279,
-  "commits": 304,
+  "commits": 306,
   "auditFailures": 0,
   "auditWarnings": 4,
-  "gscClicks28": 1,
-  "gscImpressions28": 129
+  "gscClicks28": 2,
+  "gscImpressions28": 136
  }
 ]

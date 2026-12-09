@@ -6,13 +6,13 @@ Site: sc-domain:ohmetry.com. Period: 2026-11-09 to 2026-12-07. Generated 2026-12
 
 | Page | Clicks | Impressions | CTR | Avg position |
 |---|---|---|---|---|
-| / | 1 | 123 | 0.8 % | 66.4 |
+| / | 2 | 130 | 1.5 % | 64.8 |
 | /conduit-fill-calculator/ | 0 | 3 | 0.0 % | 2.0 |
 | /hp-to-amps-calculator/ | 0 | 1 | 0.0 % | 1.0 |
 | /insulation-resistance-test-megger/ | 0 | 2 | 0.0 % | 1.0 |
 | /kva-to-amps-calculator/ | 0 | 2 | 0.0 % | 38.5 |
 | /solar-panel-calculator/ | 0 | 3 | 0.0 % | 3.0 |
-| /transformer-full-load-current-chart/ | 0 | 5 | 0.0 % | 3.2 |
+| /transformer-full-load-current-chart/ | 0 | 6 | 0.0 % | 3.0 |
 | /transformer-short-circuit-current-chart/ | 0 | 2 | 0.0 % | 5.0 |
 | /voltage-drop-calculator/ | 0 | 1 | 0.0 % | 29.0 |
 
@@ -23,11 +23,11 @@ Site: sc-domain:ohmetry.com. Period: 2026-11-09 to 2026-12-07. Generated 2026-12
 | 1000 pmpo to rms calculator | 0 | 1 | 0.0 % | 62.0 |
 | 3 phase voltage drop calculator | 0 | 1 | 0.0 % | 29.0 |
 | earth fault loop calculator | 0 | 6 | 0.0 % | 94.0 |
-| earth fault loop impedance calculator | 0 | 4 | 0.0 % | 75.0 |
+| earth fault loop impedance calculator | 0 | 5 | 0.0 % | 75.4 |
 | earth loop impedance calculator | 0 | 3 | 0.0 % | 82.7 |
 | earth size calculator | 0 | 3 | 0.0 % | 97.7 |
-| fault loop calculator | 0 | 32 | 0.0 % | 88.7 |
-| fault loop impedance calculator | 0 | 9 | 0.0 % | 81.0 |
+| fault loop calculator | 0 | 33 | 0.0 % | 88.7 |
+| fault loop impedance calculator | 0 | 11 | 0.0 % | 74.2 |
 | kva to amps | 0 | 1 | 0.0 % | 38.0 |
 | kva to amps formula three-phase | 0 | 1 | 0.0 % | 39.0 |
 | line reactor calculator | 0 | 1 | 0.0 % | 82.0 |
