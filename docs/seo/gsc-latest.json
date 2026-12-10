@@ -1,18 +1,12 @@
 {
- "generated": "2026-12-09",
- "start": "2026-11-09",
- "end": "2026-12-07",
+ "generated": "2026-12-10",
+ "start": "2026-11-10",
+ "end": "2026-12-08",
  "totals": {
   "clicks": 2,
-  "impressions": 136
+  "impressions": 140
  },
  "daily": [
-  {
-   "date": "2026-11-09",
-   "clicks": 0,
-   "impressions": 6,
-   "position": 18.2
-  },
   {
    "date": "2026-11-10",
    "clicks": 0,
@@ -180,15 +174,21 @@
    "clicks": 1,
    "impressions": 7,
    "position": 37.1
+  },
+  {
+   "date": "2026-12-08",
+   "clicks": 0,
+   "impressions": 10,
+   "position": 81.1
   }
  ],
  "pages": [
   {
    "page": "/",
    "clicks": 2,
-   "impressions": 130,
-   "ctr": 0.0154,
-   "position": 64.8
+   "impressions": 140,
+   "ctr": 0.0143,
+   "position": 66
   },
   {
    "page": "/conduit-fill-calculator/",
@@ -196,27 +196,6 @@
    "impressions": 3,
    "ctr": 0,
    "position": 2
-  },
-  {
-   "page": "/hp-to-amps-calculator/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "page": "/insulation-resistance-test-megger/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "page": "/kva-to-amps-calculator/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 38.5
   },
   {
    "page": "/solar-panel-calculator/",
@@ -238,13 +217,6 @@
    "impressions": 2,
    "ctr": 0,
    "position": 5
-  },
-  {
-   "page": "/voltage-drop-calculator/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 29
   }
  ],
  "queries": [
@@ -256,32 +228,25 @@
    "position": 62
   },
   {
-   "query": "3 phase voltage drop calculator",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 29
-  },
-  {
    "query": "earth fault loop calculator",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 8,
    "ctr": 0,
-   "position": 94
+   "position": 92
   },
   {
    "query": "earth fault loop impedance calculator",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 7,
    "ctr": 0,
-   "position": 75.4
+   "position": 79.4
   },
   {
    "query": "earth loop impedance calculator",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 82.7
+   "position": 87
   },
   {
    "query": "earth size calculator",
@@ -293,30 +258,16 @@
   {
    "query": "fault loop calculator",
    "clicks": 0,
-   "impressions": 33,
+   "impressions": 34,
    "ctr": 0,
    "position": 88.7
   },
   {
    "query": "fault loop impedance calculator",
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 12,
    "ctr": 0,
-   "position": 74.2
-  },
-  {
-   "query": "kva to amps",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 38
-  },
-  {
-   "query": "kva to amps formula three-phase",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 39
+   "position": 74.7
   },
   {
    "query": "line reactor calculator",
@@ -331,13 +282,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 6
-  },
-  {
-   "query": "nec hp chart",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
   },
   {
    "query": "neutral current calculator",
