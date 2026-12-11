@@ -1,18 +1,12 @@
 {
- "generated": "2026-12-10",
- "start": "2026-11-10",
- "end": "2026-12-08",
+ "generated": "2026-12-11",
+ "start": "2026-11-11",
+ "end": "2026-12-09",
  "totals": {
   "clicks": 2,
-  "impressions": 140
+  "impressions": 153
  },
  "daily": [
-  {
-   "date": "2026-11-10",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 62
-  },
   {
    "date": "2026-11-11",
    "clicks": 0,
@@ -180,15 +174,21 @@
    "clicks": 0,
    "impressions": 10,
    "position": 81.1
+  },
+  {
+   "date": "2026-12-09",
+   "clicks": 0,
+   "impressions": 15,
+   "position": 70
   }
  ],
  "pages": [
   {
    "page": "/",
    "clicks": 2,
-   "impressions": 140,
-   "ctr": 0.0143,
-   "position": 66
+   "impressions": 153,
+   "ctr": 0.0131,
+   "position": 66.4
   },
   {
    "page": "/conduit-fill-calculator/",
@@ -226,6 +226,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 62
+  },
+  {
+   "query": "atd x-y value calculator",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28
   },
   {
    "query": "earth fault loop calculator",
@@ -270,6 +277,13 @@
    "position": 74.7
   },
   {
+   "query": "high voltage calculation",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 44
+  },
+  {
    "query": "line reactor calculator",
    "clicks": 0,
    "impressions": 1,
@@ -282,6 +296,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 6
+  },
+  {
+   "query": "net voltage formula",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 66
   },
   {
    "query": "neutral current calculator",
@@ -314,9 +335,9 @@
   {
    "query": "voltage imbalance calculator",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 47.5
+   "position": 47
   },
   {
    "query": "voltage sag simulator",
