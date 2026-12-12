@@ -1,18 +1,12 @@
 {
- "generated": "2026-12-11",
- "start": "2026-11-11",
- "end": "2026-12-09",
+ "generated": "2026-12-12",
+ "start": "2026-11-12",
+ "end": "2026-12-10",
  "totals": {
   "clicks": 2,
-  "impressions": 153
+  "impressions": 182
  },
  "daily": [
-  {
-   "date": "2026-11-11",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 1
-  },
   {
    "date": "2026-11-12",
    "clicks": 0,
@@ -180,43 +174,35 @@
    "clicks": 0,
    "impressions": 15,
    "position": 70
+  },
+  {
+   "date": "2026-12-10",
+   "clicks": 0,
+   "impressions": 32,
+   "position": 63.9
   }
  ],
  "pages": [
   {
    "page": "/",
    "clicks": 2,
-   "impressions": 153,
-   "ctr": 0.0131,
-   "position": 66.4
+   "impressions": 181,
+   "ctr": 0.011,
+   "position": 67.4
   },
   {
-   "page": "/conduit-fill-calculator/",
+   "page": "/cable-derating-factor-chart/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
-   "position": 2
-  },
-  {
-   "page": "/solar-panel-calculator/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 3
+   "position": 1
   },
   {
    "page": "/transformer-full-load-current-chart/",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 3,
    "ctr": 0,
-   "position": 3
-  },
-  {
-   "page": "/transformer-short-circuit-current-chart/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 5
+   "position": 2
   }
  ],
  "queries": [
@@ -237,16 +223,16 @@
   {
    "query": "earth fault loop calculator",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 9,
    "ctr": 0,
-   "position": 92
+   "position": 91.9
   },
   {
    "query": "earth fault loop impedance calculator",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
-   "position": 79.4
+   "position": 81.9
   },
   {
    "query": "earth loop impedance calculator",
@@ -265,16 +251,16 @@
   {
    "query": "fault loop calculator",
    "clicks": 0,
-   "impressions": 34,
+   "impressions": 36,
    "ctr": 0,
-   "position": 88.7
+   "position": 88.8
   },
   {
    "query": "fault loop impedance calculator",
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 14,
    "ctr": 0,
-   "position": 74.7
+   "position": 74.3
   },
   {
    "query": "high voltage calculation",
@@ -296,6 +282,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 6
+  },
+  {
+   "query": "meter constant formula",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 61
   },
   {
    "query": "net voltage formula",
@@ -342,9 +335,9 @@
   {
    "query": "voltage sag simulator",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 6,
    "ctr": 0,
-   "position": 75.4
+   "position": 75.7
   }
  ]
 }
