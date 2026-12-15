@@ -1,24 +1,12 @@
 {
- "generated": "2026-12-13",
- "start": "2026-11-13",
- "end": "2026-12-11",
+ "generated": "2026-12-15",
+ "start": "2026-11-15",
+ "end": "2026-12-13",
  "totals": {
   "clicks": 2,
-  "impressions": 209
+  "impressions": 214
  },
  "daily": [
-  {
-   "date": "2026-11-13",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 79
-  },
-  {
-   "date": "2026-11-14",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 89.7
-  },
   {
    "date": "2026-11-15",
    "clicks": 0,
@@ -180,15 +168,21 @@
    "clicks": 0,
    "impressions": 28,
    "position": 66.9
+  },
+  {
+   "date": "2026-12-12",
+   "clicks": 0,
+   "impressions": 10,
+   "position": 82.2
   }
  ],
  "pages": [
   {
    "page": "/",
    "clicks": 2,
-   "impressions": 208,
-   "ctr": 0.0096,
-   "position": 67.2
+   "impressions": 213,
+   "ctr": 0.0094,
+   "position": 67.5
   },
   {
    "page": "/cable-derating-factor-chart/",
@@ -249,16 +243,9 @@
    "position": 82.6
   },
   {
-   "query": "earth size calculator",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 96.5
-  },
-  {
    "query": "fault loop calculator",
    "clicks": 0,
-   "impressions": 37,
+   "impressions": 38,
    "ctr": 0,
    "position": 88.6
   },
@@ -312,7 +299,7 @@
    "position": 56
   },
   {
-   "query": "phase imbalance calculator",
+   "query": "onderdonk equation",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
