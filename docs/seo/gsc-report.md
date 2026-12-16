@@ -1,12 +1,12 @@
 # Search Console report
 
-Site: sc-domain:ohmetry.com. Period: 2026-11-15 to 2026-12-13. Generated 2026-12-15.
+Site: sc-domain:ohmetry.com. Period: 2026-11-16 to 2026-12-14. Generated 2026-12-16.
 
 ## Top pages
 
 | Page | Clicks | Impressions | CTR | Avg position |
 |---|---|---|---|---|
-| / | 2 | 213 | 0.9 % | 67.5 |
+| / | 2 | 338 | 0.6 % | 73.7 |
 | /cable-derating-factor-chart/ | 0 | 1 | 0.0 % | 1.0 |
 | /transformer-full-load-current-chart/ | 0 | 3 | 0.0 % | 2.0 |
 
@@ -17,11 +17,11 @@ Site: sc-domain:ohmetry.com. Period: 2026-11-15 to 2026-12-13. Generated 2026-12
 | 1000 pmpo to rms calculator | 0 | 1 | 0.0 % | 62.0 |
 | atd x-y value calculator | 0 | 1 | 0.0 % | 28.0 |
 | calculate fault loop impedance | 0 | 1 | 0.0 % | 10.0 |
-| earth fault loop calculator | 0 | 10 | 0.0 % | 91.5 |
-| earth fault loop impedance calculator | 0 | 9 | 0.0 % | 79.6 |
-| earth loop impedance calculator | 0 | 5 | 0.0 % | 82.6 |
-| fault loop calculator | 0 | 38 | 0.0 % | 88.6 |
-| fault loop impedance calculator | 0 | 18 | 0.0 % | 74.0 |
+| earth fault loop calculator | 0 | 11 | 0.0 % | 92.3 |
+| earth fault loop impedance calculator | 0 | 10 | 0.0 % | 79.4 |
+| earth loop impedance calculator | 0 | 6 | 0.0 % | 83.0 |
+| fault loop calculator | 0 | 40 | 0.0 % | 88.7 |
+| fault loop impedance calculator | 0 | 20 | 0.0 % | 74.3 |
 | high voltage calculation | 0 | 1 | 0.0 % | 44.0 |
 | line reactor calculator | 0 | 1 | 0.0 % | 82.0 |
 | loop impedance calculation | 0 | 1 | 0.0 % | 6.0 |
@@ -31,7 +31,7 @@ Site: sc-domain:ohmetry.com. Period: 2026-11-15 to 2026-12-13. Generated 2026-12
 | onderdonk equation | 0 | 1 | 0.0 % | 77.0 |
 | residual unbalance calculator | 0 | 1 | 0.0 % | 86.0 |
 | touch voltage formula | 0 | 2 | 0.0 % | 70.5 |
-| voltage imbalance calculator | 0 | 3 | 0.0 % | 47.0 |
+| voltage imbalance calculator | 0 | 4 | 0.0 % | 53.8 |
 | voltage sag simulator | 0 | 6 | 0.0 % | 75.7 |
 
 ## How to read this

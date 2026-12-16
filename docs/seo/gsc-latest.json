@@ -1,18 +1,12 @@
 {
- "generated": "2026-12-15",
- "start": "2026-11-15",
- "end": "2026-12-13",
+ "generated": "2026-12-16",
+ "start": "2026-11-16",
+ "end": "2026-12-14",
  "totals": {
   "clicks": 2,
-  "impressions": 214
+  "impressions": 339
  },
  "daily": [
-  {
-   "date": "2026-11-15",
-   "clicks": 0,
-   "impressions": 0,
-   "position": 0
-  },
   {
    "date": "2026-11-16",
    "clicks": 0,
@@ -174,15 +168,27 @@
    "clicks": 0,
    "impressions": 10,
    "position": 82.2
+  },
+  {
+   "date": "2026-12-13",
+   "clicks": 0,
+   "impressions": 106,
+   "position": 84
+  },
+  {
+   "date": "2026-12-14",
+   "clicks": 0,
+   "impressions": 19,
+   "position": 86.2
   }
  ],
  "pages": [
   {
    "page": "/",
    "clicks": 2,
-   "impressions": 213,
-   "ctr": 0.0094,
-   "position": 67.5
+   "impressions": 338,
+   "ctr": 0.0059,
+   "position": 73.7
   },
   {
    "page": "/cable-derating-factor-chart/",
@@ -224,37 +230,37 @@
   {
    "query": "earth fault loop calculator",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 11,
    "ctr": 0,
-   "position": 91.5
+   "position": 92.3
   },
   {
    "query": "earth fault loop impedance calculator",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 10,
    "ctr": 0,
-   "position": 79.6
+   "position": 79.4
   },
   {
    "query": "earth loop impedance calculator",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 6,
    "ctr": 0,
-   "position": 82.6
+   "position": 83
   },
   {
    "query": "fault loop calculator",
    "clicks": 0,
-   "impressions": 38,
+   "impressions": 40,
    "ctr": 0,
-   "position": 88.6
+   "position": 88.7
   },
   {
    "query": "fault loop impedance calculator",
    "clicks": 0,
-   "impressions": 18,
+   "impressions": 20,
    "ctr": 0,
-   "position": 74
+   "position": 74.3
   },
   {
    "query": "high voltage calculation",
@@ -322,9 +328,9 @@
   {
    "query": "voltage imbalance calculator",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 47
+   "position": 53.8
   },
   {
    "query": "voltage sag simulator",
