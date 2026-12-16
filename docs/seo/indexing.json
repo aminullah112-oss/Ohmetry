@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-16",
  "site": "sc-domain:ohmetry.com",
  "total": 65,
  "indexed": 2,
@@ -8,7 +8,7 @@
    "url": "https://ohmetry.com/",
    "verdict": "PASS",
    "coverage": "Submitted and indexed",
-   "crawled": "2026-11-25",
+   "crawled": "2026-12-15",
    "fetch": "SUCCESSFUL",
    "robots": "ALLOWED",
    "indexing": "INDEXING_ALLOWED",

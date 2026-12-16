@@ -1,6 +1,6 @@
 # Indexing status (URL Inspection API)
 
-Site: sc-domain:ohmetry.com. Checked 2026-12-09. 65 sitemap URLs: 2 indexed, 63 not indexed, 0 could not be checked.
+Site: sc-domain:ohmetry.com. Checked 2026-12-16. 65 sitemap URLs: 2 indexed, 63 not indexed, 0 could not be checked.
 
 ## Not indexed
 
@@ -75,5 +75,5 @@ Site: sc-domain:ohmetry.com. Checked 2026-12-09. 65 sitemap URLs: 2 indexed, 63 
 
 ## Indexed
 
-- / (last crawl 2026-11-25)
+- / (last crawl 2026-12-15)
 - /transformer-full-load-current-chart/ (last crawl 2026-11-03)
