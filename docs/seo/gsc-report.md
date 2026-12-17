@@ -1,12 +1,12 @@
 # Search Console report
 
-Site: sc-domain:ohmetry.com. Period: 2026-11-16 to 2026-12-14. Generated 2026-12-16.
+Site: sc-domain:ohmetry.com. Period: 2026-11-17 to 2026-12-15. Generated 2026-12-17.
 
 ## Top pages
 
 | Page | Clicks | Impressions | CTR | Avg position |
 |---|---|---|---|---|
-| / | 2 | 338 | 0.6 % | 73.7 |
+| / | 2 | 340 | 0.6 % | 73.8 |
 | /cable-derating-factor-chart/ | 0 | 1 | 0.0 % | 1.0 |
 | /transformer-full-load-current-chart/ | 0 | 3 | 0.0 % | 2.0 |
 
@@ -20,10 +20,9 @@ Site: sc-domain:ohmetry.com. Period: 2026-11-16 to 2026-12-14. Generated 2026-12
 | earth fault loop calculator | 0 | 11 | 0.0 % | 92.3 |
 | earth fault loop impedance calculator | 0 | 10 | 0.0 % | 79.4 |
 | earth loop impedance calculator | 0 | 6 | 0.0 % | 83.0 |
-| fault loop calculator | 0 | 40 | 0.0 % | 88.7 |
+| fault loop calculator | 0 | 42 | 0.0 % | 88.9 |
 | fault loop impedance calculator | 0 | 20 | 0.0 % | 74.3 |
 | high voltage calculation | 0 | 1 | 0.0 % | 44.0 |
-| line reactor calculator | 0 | 1 | 0.0 % | 82.0 |
 | loop impedance calculation | 0 | 1 | 0.0 % | 6.0 |
 | meter constant formula | 0 | 2 | 0.0 % | 61.0 |
 | net voltage formula | 0 | 1 | 0.0 % | 66.0 |

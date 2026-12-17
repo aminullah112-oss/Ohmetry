@@ -1,18 +1,12 @@
 {
- "generated": "2026-12-16",
- "start": "2026-11-16",
- "end": "2026-12-14",
+ "generated": "2026-12-17",
+ "start": "2026-11-17",
+ "end": "2026-12-15",
  "totals": {
   "clicks": 2,
-  "impressions": 339
+  "impressions": 341
  },
  "daily": [
-  {
-   "date": "2026-11-16",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 82
-  },
   {
    "date": "2026-11-17",
    "clicks": 0,
@@ -180,15 +174,21 @@
    "clicks": 0,
    "impressions": 19,
    "position": 86.2
+  },
+  {
+   "date": "2026-12-15",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 88.3
   }
  ],
  "pages": [
   {
    "page": "/",
    "clicks": 2,
-   "impressions": 338,
+   "impressions": 340,
    "ctr": 0.0059,
-   "position": 73.7
+   "position": 73.8
   },
   {
    "page": "/cable-derating-factor-chart/",
@@ -251,9 +251,9 @@
   {
    "query": "fault loop calculator",
    "clicks": 0,
-   "impressions": 40,
+   "impressions": 42,
    "ctr": 0,
-   "position": 88.7
+   "position": 88.9
   },
   {
    "query": "fault loop impedance calculator",
@@ -268,13 +268,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 44
-  },
-  {
-   "query": "line reactor calculator",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 82
   },
   {
    "query": "loop impedance calculation",
