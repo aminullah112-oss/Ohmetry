@@ -1,12 +1,12 @@
 # Search Console report
 
-Site: sc-domain:ohmetry.com. Period: 2026-11-17 to 2026-12-15. Generated 2026-12-17.
+Site: sc-domain:ohmetry.com. Period: 2026-11-18 to 2026-12-16. Generated 2026-12-18.
 
 ## Top pages
 
 | Page | Clicks | Impressions | CTR | Avg position |
 |---|---|---|---|---|
-| / | 2 | 340 | 0.6 % | 73.8 |
+| / | 2 | 338 | 0.6 % | 74.1 |
 | /cable-derating-factor-chart/ | 0 | 1 | 0.0 % | 1.0 |
 | /transformer-full-load-current-chart/ | 0 | 3 | 0.0 % | 2.0 |
 
@@ -14,7 +14,6 @@ Site: sc-domain:ohmetry.com. Period: 2026-11-17 to 2026-12-15. Generated 2026-12
 
 | Query | Clicks | Impressions | CTR | Avg position |
 |---|---|---|---|---|
-| 1000 pmpo to rms calculator | 0 | 1 | 0.0 % | 62.0 |
 | atd x-y value calculator | 0 | 1 | 0.0 % | 28.0 |
 | calculate fault loop impedance | 0 | 1 | 0.0 % | 10.0 |
 | earth fault loop calculator | 0 | 11 | 0.0 % | 92.3 |

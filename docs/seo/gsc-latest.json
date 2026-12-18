@@ -1,18 +1,12 @@
 {
- "generated": "2026-12-17",
- "start": "2026-11-17",
- "end": "2026-12-15",
+ "generated": "2026-12-18",
+ "start": "2026-11-18",
+ "end": "2026-12-16",
  "totals": {
   "clicks": 2,
-  "impressions": 341
+  "impressions": 339
  },
  "daily": [
-  {
-   "date": "2026-11-17",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 31.5
-  },
   {
    "date": "2026-11-18",
    "clicks": 0,
@@ -180,15 +174,21 @@
    "clicks": 0,
    "impressions": 3,
    "position": 88.3
+  },
+  {
+   "date": "2026-12-16",
+   "clicks": 0,
+   "impressions": 0,
+   "position": 0
   }
  ],
  "pages": [
   {
    "page": "/",
    "clicks": 2,
-   "impressions": 340,
+   "impressions": 338,
    "ctr": 0.0059,
-   "position": 73.8
+   "position": 74.1
   },
   {
    "page": "/cable-derating-factor-chart/",
@@ -206,13 +206,6 @@
   }
  ],
  "queries": [
-  {
-   "query": "1000 pmpo to rms calculator",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 62
-  },
   {
    "query": "atd x-y value calculator",
    "clicks": 0,
